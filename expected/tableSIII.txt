@@ -1,0 +1,6 @@
+$m_\Sigma$, $r_\Sigma$ & $0.235,\ 0.3251508$ & $0.21726925,\ 0.2634393$
+Cutoff and number $|L|$ of real modes & $72,\ 5329$ & $24,\ 2401$
+Exponential nodes for $U_{\theta,0}$, $\mathcal W[U_{*,0}]$ & $36,\ 20$ & $36,\ 18$
+Maximum excitation grade $K$ & $13$ & $17$
+Fields for optimization and state selection & $12\,288$ & $12\,288$
+Spectral measurement fields & $24\,576$ & $65\,536$

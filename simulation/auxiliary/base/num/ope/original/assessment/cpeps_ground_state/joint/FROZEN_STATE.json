@@ -1,0 +1,515 @@
+{
+  "status": "frozen_for_independent_validation",
+  "model": {
+    "model_class": "ResponseOptimizedSOS",
+    "family": "general_SOS_with_free_auxiliary_responses",
+    "physical": {
+      "R": 2.0,
+      "Lam": 4.0,
+      "mu": 0.5,
+      "g": 68.0,
+      "r": 0.6878909377038098
+    },
+    "L": 8,
+    "beta": 4.0,
+    "channels": 2,
+    "D": 8,
+    "covariance_tail_L": 2048,
+    "response_filters": [
+      [
+        "single",
+        4.0
+      ],
+      [
+        "single",
+        15.78472510440789
+      ]
+    ],
+    "physical_projection": false,
+    "sample_bits": 30,
+    "sampling_rule": "Sobol endpoint-only digital-cell midpoint; nonzero interior values unchanged",
+    "directions": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        2.0
+      ]
+    ],
+    "quadratic": true,
+    "quadratic_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "theta": [
+      -1.153078849239812,
+      0.039960207665096364,
+      7.572403830230182,
+      0.9584215997568857,
+      0.6077567887174095,
+      -4.075323568751074,
+      2.0689043223116816,
+      2.1734228577942107e-06,
+      0.07198212497340273,
+      -0.008742838866790009,
+      0.03997614961742692,
+      1.3862943611198906,
+      2.7590427068698986,
+      1.3862943611198906
+    ],
+    "theta_layout": [
+      "log_alpha_zero",
+      "log_rho",
+      "B_0_0",
+      "B_1_0",
+      "B_1_1",
+      "B_2_0",
+      "B_2_1",
+      "B_2_2",
+      "T_0_0",
+      "T_0_1",
+      "T_1_1",
+      "log_aux_pole0",
+      "log_aux_pole1",
+      "log_source_beta"
+    ],
+    "auxiliary_quadratic_matrix": [
+      [
+        0.07198212497340273,
+        -0.008742838866790009
+      ],
+      [
+        -0.008742838866790009,
+        0.03997614961742692
+      ]
+    ],
+    "auxiliary_wick_covariance": [
+      [
+        2.261810686429494,
+        2.278286446672754
+      ],
+      [
+        2.2782864466727544,
+        4.386847461925781
+      ]
+    ],
+    "direction_wick_covariances": [
+      2.261810686429494,
+      4.386847461925781,
+      11.205231041700783,
+      2.092085255009766,
+      28.922346320823635
+    ],
+    "alpha0": 0.4098262054840376,
+    "rho": 1.0407693587255047,
+    "transformed_poles": [
+      0.0668925337129324,
+      0.2151803841054698,
+      0.5913139273898994,
+      1.4856116403994961,
+      3.4447552029468738,
+      7.055632696065859,
+      11.9631839819136,
+      15.840500725472456
+    ],
+    "alpha_by_l": [
+      0.4098262054840376,
+      0.9145446394358316,
+      1.3385035051432652,
+      1.7174712248128472,
+      2.0500176728350787,
+      2.3356547429666357,
+      2.577119789676141,
+      2.7792759482696834,
+      2.947749976539372
+    ],
+    "action_convention": "U2=x.T T x/(2 beta^2); U4=:z.T(B B.T)z:/(24 beta^4), z=(x1^2,x2^2,sqrt2*x1*x2)",
+    "stability": {
+      "sufficient_stability": true,
+      "quartic_coercive": true,
+      "minimum_leading_quartic_on_unit_circle": 0.9929018561955599,
+      "quartic_gram_eigenvalues": [
+        3.58023334411016e-13,
+        3.783077448914561,
+        75.73478988118515
+      ],
+      "auxiliary_quadratic_eigenvalues": [
+        0.037743654135583636,
+        0.07421462045524602
+      ],
+      "Wick_subtracted_quadratic_eigenvalues": [
+        -0.14239306835557503,
+        -0.0259210519495889
+      ]
+    },
+    "quartic_factor": [
+      [
+        7.572403830230182,
+        0.0,
+        0.0
+      ],
+      [
+        0.9584215997568857,
+        0.6077567887174095,
+        0.0
+      ],
+      [
+        -4.075323568751074,
+        2.0689043223116816,
+        2.1734228577942107e-06
+      ]
+    ],
+    "quartic_gram": [
+      [
+        57.34129976808473,
+        7.257555392974379,
+        -30.859995801437965
+      ],
+      [
+        7.257555392974379,
+        1.2879402771126458,
+        -2.6484874871976287
+      ],
+      [
+        -30.859995801437965,
+        -2.6484874871976287,
+        20.88862728490267
+      ]
+    ],
+    "quartic_polynomial_coefficients": [
+      57.34129976808473,
+      -87.2852491943407,
+      56.2923653557541,
+      -7.491053848340652,
+      1.2879402771126458
+    ],
+    "quartic_nonnegative_by_construction": true,
+    "quartic_direction_decomposition": [
+      57.933513293709055,
+      -47.99121828851305,
+      -16.193900121229753,
+      12.27692845618876,
+      3.324758139416668
+    ],
+    "integration_proposal": "independent auxiliary quadratic integrated analytically",
+    "underlying_state_class": "SOSAuxSphere",
+    "gaussian_parameter_alpha0": 0.3156633917128103,
+    "effective_gaussian_alpha0": 0.4098262054840376,
+    "quadratic_absorption_preserves_B_max_error": 0.0,
+    "energy_control": "exact full polynomial insertion under Gaussian proposal",
+    "gaussian_quartic_derivative_energy_control": 1.2253269864896874,
+    "base_model": {
+      "model_class": "FullControlSOS",
+      "family": "general_binary_SOS_auxiliary",
+      "physical": {
+        "R": 2.0,
+        "Lam": 4.0,
+        "mu": 0.5,
+        "g": 68.0,
+        "r": 0.6878909377038098
+      },
+      "L": 8,
+      "beta": 4.0,
+      "channels": 2,
+      "D": 8,
+      "covariance_tail_L": 2048,
+      "response_filters": [
+        [
+          "single",
+          4.0
+        ],
+        [
+          "single",
+          15.78472510440789
+        ]
+      ],
+      "physical_projection": false,
+      "sample_bits": 30,
+      "sampling_rule": "Sobol endpoint-only digital-cell midpoint; nonzero interior values unchanged",
+      "directions": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          2.0
+        ]
+      ],
+      "quadratic": true,
+      "quadratic_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "theta": [
+        -1.153078849239812,
+        0.039960207665096364,
+        7.572403830230182,
+        0.9584215997568857,
+        0.6077567887174095,
+        -4.075323568751074,
+        2.0689043223116816,
+        2.1734228577942107e-06,
+        0.07198212497340273,
+        -0.008742838866790009,
+        0.03997614961742692
+      ],
+      "theta_layout": [
+        "log_alpha_zero",
+        "log_rho",
+        "B_0_0",
+        "B_1_0",
+        "B_1_1",
+        "B_2_0",
+        "B_2_1",
+        "B_2_2",
+        "T_0_0",
+        "T_0_1",
+        "T_1_1"
+      ],
+      "auxiliary_quadratic_matrix": [
+        [
+          0.07198212497340273,
+          -0.008742838866790009
+        ],
+        [
+          -0.008742838866790009,
+          0.03997614961742692
+        ]
+      ],
+      "auxiliary_wick_covariance": [
+        [
+          2.261810686429494,
+          2.278286446672754
+        ],
+        [
+          2.2782864466727544,
+          4.386847461925781
+        ]
+      ],
+      "direction_wick_covariances": [
+        2.261810686429494,
+        4.386847461925781,
+        11.205231041700783,
+        2.092085255009766,
+        28.922346320823635
+      ],
+      "alpha0": 0.4098262054840376,
+      "rho": 1.0407693587255047,
+      "transformed_poles": [
+        0.0668925337129324,
+        0.2151803841054698,
+        0.5913139273898994,
+        1.4856116403994961,
+        3.4447552029468738,
+        7.055632696065859,
+        11.9631839819136,
+        15.840500725472456
+      ],
+      "alpha_by_l": [
+        0.4098262054840376,
+        0.9145446394358316,
+        1.3385035051432652,
+        1.7174712248128472,
+        2.0500176728350787,
+        2.3356547429666357,
+        2.577119789676141,
+        2.7792759482696834,
+        2.947749976539372
+      ],
+      "action_convention": "U2=x.T T x/(2 beta^2); U4=:z.T(B B.T)z:/(24 beta^4), z=(x1^2,x2^2,sqrt2*x1*x2)",
+      "stability": {
+        "sufficient_stability": true,
+        "quartic_coercive": true,
+        "minimum_leading_quartic_on_unit_circle": 0.9929018561955599,
+        "quartic_gram_eigenvalues": [
+          3.58023334411016e-13,
+          3.783077448914561,
+          75.73478988118515
+        ],
+        "auxiliary_quadratic_eigenvalues": [
+          0.037743654135583636,
+          0.07421462045524602
+        ],
+        "Wick_subtracted_quadratic_eigenvalues": [
+          -0.14239306835557503,
+          -0.0259210519495889
+        ]
+      },
+      "quartic_factor": [
+        [
+          7.572403830230182,
+          0.0,
+          0.0
+        ],
+        [
+          0.9584215997568857,
+          0.6077567887174095,
+          0.0
+        ],
+        [
+          -4.075323568751074,
+          2.0689043223116816,
+          2.1734228577942107e-06
+        ]
+      ],
+      "quartic_gram": [
+        [
+          57.34129976808473,
+          7.257555392974379,
+          -30.859995801437965
+        ],
+        [
+          7.257555392974379,
+          1.2879402771126458,
+          -2.6484874871976287
+        ],
+        [
+          -30.859995801437965,
+          -2.6484874871976287,
+          20.88862728490267
+        ]
+      ],
+      "quartic_polynomial_coefficients": [
+        57.34129976808473,
+        -87.2852491943407,
+        56.2923653557541,
+        -7.491053848340652,
+        1.2879402771126458
+      ],
+      "quartic_nonnegative_by_construction": true,
+      "quartic_direction_decomposition": [
+        57.933513293709055,
+        -47.99121828851305,
+        -16.193900121229753,
+        12.27692845618876,
+        3.324758139416668
+      ],
+      "integration_proposal": "independent auxiliary quadratic integrated analytically",
+      "underlying_state_class": "SOSAuxSphere",
+      "gaussian_parameter_alpha0": 0.3156633917128103,
+      "effective_gaussian_alpha0": 0.4098262054840376,
+      "quadratic_absorption_preserves_B_max_error": 0.0,
+      "energy_control": "exact full polynomial insertion under Gaussian proposal",
+      "gaussian_quartic_derivative_energy_control": 1.2253269864896874
+    },
+    "optimized_auxiliary_poles": [
+      4.0,
+      15.78472510440789
+    ],
+    "optimized_beta": 4.0
+  },
+  "theta": [
+    -1.153078849239812,
+    0.039960207665096364,
+    7.572403830230182,
+    0.9584215997568857,
+    0.6077567887174095,
+    -4.075323568751074,
+    2.0689043223116816,
+    2.1734228577942107e-06,
+    0.07198212497340273,
+    -0.008742838866790009,
+    0.03997614961742692,
+    1.3862943611198906,
+    2.7590427068698986,
+    1.3862943611198906
+  ],
+  "coefficients": [
+    1.0,
+    0.19525031623789718,
+    -0.06781119930674882,
+    0.018926949771936957,
+    -0.005765235093741932
+  ],
+  "omega": [
+    0.0,
+    0.85,
+    1.7,
+    2.55,
+    3.4
+  ],
+  "Hamiltonian_unchanged": true,
+  "completed_iterations": 6,
+  "accepted_joint_iterations": [
+    4
+  ],
+  "source_result_chain": [
+    {
+      "file": "joint/iteration_000/RESULT.json",
+      "sha256": "06e752a6ec1a6a41d57d4ef3e65aa89e2fda1d6f84cec2f868dce4b4220b390b"
+    },
+    {
+      "file": "joint/iteration_001/RESULT.json",
+      "sha256": "2a134ce5e7ec1639ac7a440a0936418364d4ae657d23f99d047d16d5f9cc7860"
+    },
+    {
+      "file": "joint/iteration_002/RESULT.json",
+      "sha256": "a97df281644feb0b9f8b109c467734443467af5b87d214d783f8c70b2ce404e9"
+    },
+    {
+      "file": "joint/iteration_003/RESULT.json",
+      "sha256": "9bdb17cf33dec33840d1be8c72760d05b24cb671897a560e32563c0854bea998"
+    },
+    {
+      "file": "joint/iteration_004/RESULT.json",
+      "sha256": "bbb027dd29ff990b9442b1085d100a9d64f75f08c2e29b7604ad379b586888d7"
+    },
+    {
+      "file": "joint/iteration_005/RESULT.json",
+      "sha256": "167914e766e0c1cff3c44eb0cb26c3b40efd7cfb3bbeb5d0c6fffefc57ca012f"
+    }
+  ],
+  "manifest_sha256": "a95b763c1c42971043f456b6279d1f4a2b6b10fce43211bdd65627c6c98a1c40",
+  "driver_stop_status": "profiled_cpu_budget_reached",
+  "driver_STATE_matches_reconstructed": true,
+  "global_optimizer_convergence_certified": false,
+  "critical_tuning_performed": false,
+  "R5_used": false
+}

@@ -1,0 +1,20 @@
+Paths for $Z(\tau)$, intervals per path & $25\,600,\ 240$ & $25\,600,\ 160$
+Additional paths for the omitted modes in $Z(\tau)$ & $7680$ & ---
+Fields for $e$ and $C(0)$, fields per block & $24\,576,\ 512$ & $16\,384,\ 512$
+Independent midpoints & $128$ & $128$
+Half paths per midpoint, intervals per half path & $64,\ 64$ & $64,\ 40$
+$E_*$ & $-1.806$ & $-0.825$
+$\tau$, $t$ & $3.30$, $1.36$ & $2.64$, $0.80$
+$Z_U$ & $1.41052$ & $1.32738$
+$10^3 e_U$ & $1.2070$ & $-0.7095$
+$\gamma$ & $0.26688$ & $0.42514$
+$a$, $b_0$ & $0.0221532,\ 20.1840$ & $0.0073957,\ 7.7741$
+$10^4 C(0)$ & $10.6762$ & $7.7895$
+$10^6 C(t)$ & $36.7963$ & $10.4353$
+$10^8\|B\|_{\widetilde\psi_\theta}^2$ & $6.3547$ & $6.3592$
+$10^{11}\|BR_L\|_{\widetilde\psi_\theta}^2$ & $9.1020$ & $8.4504$
+$10^8\|BW\|_{\widetilde\psi_\theta}^2$ & $1.3927$ & $1.0376$
+$10^8\|D_U B\|_{\widetilde\psi_\theta}^2$ & $2.5378$ & $2.7997$
+$\sqrt{a C(0)+b_0 C(t)}$ & $0.027683$ & $0.009321$
+Upper bound on $\delta_{\rm high}$ & $0.001327$ & $0.000907$
+Upper bound on $\delta_\theta$ & $1.66\times10^{-14}$ & $4.23\times10^{-14}$

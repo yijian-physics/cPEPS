@@ -1,0 +1,20 @@
+{
+  "files": {
+    "cpeps_criticality/descent_followup/contraction/MANIFEST.json": {
+      "bytes": 89567,
+      "sha256": "f1be377f1cc1000ac713b9dbbf022d29019d61a2b626e6ca0dba08bf4f6e306f"
+    },
+    "cpeps_criticality/descent_followup/fresh_hmc/MANIFEST.json": {
+      "bytes": 44748,
+      "sha256": "6f57e78f7d0c6205929b4b175239c6aed2ff5e728f2aefff067bd182db4238df"
+    },
+    "cpeps_criticality/descent_followup/fresh_hmc/STATE.json": {
+      "bytes": 11812,
+      "sha256": "04e4dedb5d79bcf15da267eb1dc8fe92ab13f94de834d0fb2a01b5654e8be00a"
+    },
+    "cpeps_ground_state/joint/FROZEN_STATE.json": {
+      "bytes": 12083,
+      "sha256": "e436b2fd5d39aa4950eab2d07ca2d8a9f590805d84cb942fa4dd84343a7b7705"
+    }
+  }
+}

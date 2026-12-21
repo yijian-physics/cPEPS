@@ -1,0 +1,401 @@
+{
+  "status": "complete",
+  "burn_completed": 512,
+  "draws_completed": 4096,
+  "chunks": [
+    {
+      "file": "chunk_000000_000064.npz",
+      "sha256": "78102dfaae7dc6c33a6933460c67316a20c0663fa7bef9a04cce9ddf5f6e50c1",
+      "first": 0,
+      "count": 64
+    },
+    {
+      "file": "chunk_000064_000128.npz",
+      "sha256": "6a3995e362de67981eb45990b8a63c64348cdc1caf09a526d60de3b828ea2235",
+      "first": 64,
+      "count": 64
+    },
+    {
+      "file": "chunk_000128_000192.npz",
+      "sha256": "1783cccc4f7bbf7630eeb0c4a27ab47e53cc0546460df6170b6c0bfd3897ad8a",
+      "first": 128,
+      "count": 64
+    },
+    {
+      "file": "chunk_000192_000256.npz",
+      "sha256": "a723ac61b01305e881755fe870dc4da5287ead00b6ea4ce9012ce957527fafa1",
+      "first": 192,
+      "count": 64
+    },
+    {
+      "file": "chunk_000256_000320.npz",
+      "sha256": "696a6426acb7b3f26318add1f9449fe8fb2a0331f1fd7cc497ebc79841ef42c1",
+      "first": 256,
+      "count": 64
+    },
+    {
+      "file": "chunk_000320_000384.npz",
+      "sha256": "826012574eb1f49d8cd42776e84b9e19e8e38363c3e9eb8c55e7f39199c2689e",
+      "first": 320,
+      "count": 64
+    },
+    {
+      "file": "chunk_000384_000448.npz",
+      "sha256": "451e637ea6c09af80c1b4d649fe995ebdf57cd100b0b0f81e6969dd729d15932",
+      "first": 384,
+      "count": 64
+    },
+    {
+      "file": "chunk_000448_000512.npz",
+      "sha256": "026df0f5a7fe1e14a8ffd106bf20d846b37615e1434fa18b1f0c167e64d31ffc",
+      "first": 448,
+      "count": 64
+    },
+    {
+      "file": "chunk_000512_000576.npz",
+      "sha256": "ca52166de847d531db1b085bb0f70829280398b96947097508f5f80913fceae5",
+      "first": 512,
+      "count": 64
+    },
+    {
+      "file": "chunk_000576_000640.npz",
+      "sha256": "c7773ff8053dad29bca82c5f78cdfb85c1bc2d6541474617d8f18aa2934095f3",
+      "first": 576,
+      "count": 64
+    },
+    {
+      "file": "chunk_000640_000704.npz",
+      "sha256": "4eda60de8fe835cfd4aec1a558860d79230abcf119a400340b25e08039faee14",
+      "first": 640,
+      "count": 64
+    },
+    {
+      "file": "chunk_000704_000768.npz",
+      "sha256": "4896937b59fb5dceb36368be8175486cb548b8450558839762ca6b83595d3bed",
+      "first": 704,
+      "count": 64
+    },
+    {
+      "file": "chunk_000768_000832.npz",
+      "sha256": "e4c364f9761984f80e1c78658705a544d6540d59a727e0b270338325a06611a6",
+      "first": 768,
+      "count": 64
+    },
+    {
+      "file": "chunk_000832_000896.npz",
+      "sha256": "2b769b05759c61495331e36e0fc789a4fb82c88846cfa2b1881f538f1823c448",
+      "first": 832,
+      "count": 64
+    },
+    {
+      "file": "chunk_000896_000960.npz",
+      "sha256": "c75f6d581e013ef8e0be4cc109b52953e24bd64bcf97ee4e3a66f33628c8cf3f",
+      "first": 896,
+      "count": 64
+    },
+    {
+      "file": "chunk_000960_001024.npz",
+      "sha256": "872f488aed0ae6dfdc700ee021a61c5672a63a2b4381ceb655d44cf0ef05af11",
+      "first": 960,
+      "count": 64
+    },
+    {
+      "file": "chunk_001024_001088.npz",
+      "sha256": "59185c5e008ee75c097f02aac521234c79d251af6ed5f042de6aee998dfea615",
+      "first": 1024,
+      "count": 64
+    },
+    {
+      "file": "chunk_001088_001152.npz",
+      "sha256": "7fecadf052ad0bb5e4798296be8c687b957536c2b8f2f469289509a14fbdb46c",
+      "first": 1088,
+      "count": 64
+    },
+    {
+      "file": "chunk_001152_001216.npz",
+      "sha256": "1c01db985b80ec159fc2ec580c63f1b734cc163fb4a96c1b31a75f6763c0415e",
+      "first": 1152,
+      "count": 64
+    },
+    {
+      "file": "chunk_001216_001280.npz",
+      "sha256": "c8ef8e1282f55043b6ef79f283570ef94f507272279ab853b2d26540115e388f",
+      "first": 1216,
+      "count": 64
+    },
+    {
+      "file": "chunk_001280_001344.npz",
+      "sha256": "b1566eee193a696f30dc6ccf6bb8883c610012bd86887e4089ebe18e43ae91f0",
+      "first": 1280,
+      "count": 64
+    },
+    {
+      "file": "chunk_001344_001408.npz",
+      "sha256": "b3782a7715bfe7d3e6bceccfbcfdc21329b31e2a2496ee83b1e0c8580ff74b8c",
+      "first": 1344,
+      "count": 64
+    },
+    {
+      "file": "chunk_001408_001472.npz",
+      "sha256": "bdb70537664aae90aa6272f85c655ab7569e8832c775596cf9745d88102232bb",
+      "first": 1408,
+      "count": 64
+    },
+    {
+      "file": "chunk_001472_001536.npz",
+      "sha256": "5c1e4abec0ef7263b829456ee90bd60367595d0382842fae03b5335a4b902690",
+      "first": 1472,
+      "count": 64
+    },
+    {
+      "file": "chunk_001536_001600.npz",
+      "sha256": "8b5d144bb20d373f63e485456aca28beafa39e4473338730a4ce9af7e23441b2",
+      "first": 1536,
+      "count": 64
+    },
+    {
+      "file": "chunk_001600_001664.npz",
+      "sha256": "dc11484c933188d403e52fba13730b7b4c55c6174187d03cf649a766b9785b16",
+      "first": 1600,
+      "count": 64
+    },
+    {
+      "file": "chunk_001664_001728.npz",
+      "sha256": "f5a9be3b99f9214fc06923b47ed21f612c77ac56b075fe39e51dba7ee4a5cbea",
+      "first": 1664,
+      "count": 64
+    },
+    {
+      "file": "chunk_001728_001792.npz",
+      "sha256": "beacf7a16543ba2ec16ecdb4d0b1368de5a7b6b2d9ec5b7ae6b3c35fa3401289",
+      "first": 1728,
+      "count": 64
+    },
+    {
+      "file": "chunk_001792_001856.npz",
+      "sha256": "e45dc7d0062937205b152f53efff5ca0d2a74ed75f265356015e74d3b6d20697",
+      "first": 1792,
+      "count": 64
+    },
+    {
+      "file": "chunk_001856_001920.npz",
+      "sha256": "d7d0e0a2427d7a3e384d6cad5a06618d07aa25ba58ab0c56e284ac49c997787f",
+      "first": 1856,
+      "count": 64
+    },
+    {
+      "file": "chunk_001920_001984.npz",
+      "sha256": "797963ae52c28bf0c731536d43ca311473540686533bcc0d8ba66956858a88f9",
+      "first": 1920,
+      "count": 64
+    },
+    {
+      "file": "chunk_001984_002048.npz",
+      "sha256": "dcab0d77b68b9ba6810273549b370ca6807da09d825fcae0ef724081f1a9c28d",
+      "first": 1984,
+      "count": 64
+    },
+    {
+      "file": "chunk_002048_002112.npz",
+      "sha256": "05261da94f082f7b30a10a8603e83fc21bf297dacc96d4039fe58612fb0a2e23",
+      "first": 2048,
+      "count": 64
+    },
+    {
+      "file": "chunk_002112_002176.npz",
+      "sha256": "43fe57935e855adaf90e234b662e64dfb3ef02fce3acc8fde959153556399c91",
+      "first": 2112,
+      "count": 64
+    },
+    {
+      "file": "chunk_002176_002240.npz",
+      "sha256": "2f856d56733134175d5aa7f919c922865f0dfd7f1d41974437805ffad7573133",
+      "first": 2176,
+      "count": 64
+    },
+    {
+      "file": "chunk_002240_002304.npz",
+      "sha256": "bc1ec24b9c387e89d1af4c55a7fb88f85ca1ab6a74f0a42dafe0eebba4cf1d87",
+      "first": 2240,
+      "count": 64
+    },
+    {
+      "file": "chunk_002304_002368.npz",
+      "sha256": "89d402ad0593f4d417528583af77c2295f94c4bbd67ae14b39aa566ee829d6af",
+      "first": 2304,
+      "count": 64
+    },
+    {
+      "file": "chunk_002368_002432.npz",
+      "sha256": "468feb74a9c3b3905baebf77a9ad7c3d1ef96a2c5563e06011c2a835221bd6a8",
+      "first": 2368,
+      "count": 64
+    },
+    {
+      "file": "chunk_002432_002496.npz",
+      "sha256": "28af3a1d570e8db252948d5ddf48dcfbcd975a8c334b17cd61414e068610a2da",
+      "first": 2432,
+      "count": 64
+    },
+    {
+      "file": "chunk_002496_002560.npz",
+      "sha256": "3c13fe5f25fab90318bc069eec845a8405875e2676831f953bae9d3543f3d008",
+      "first": 2496,
+      "count": 64
+    },
+    {
+      "file": "chunk_002560_002624.npz",
+      "sha256": "4ce4b245ffb01c52c01245c8ad77990ad8d65a329e63adb83c4903b7577c4040",
+      "first": 2560,
+      "count": 64
+    },
+    {
+      "file": "chunk_002624_002688.npz",
+      "sha256": "6b7d4b51a556afd98b027f17da02187f88e8be2d1258507e338c7e846e5b1ef1",
+      "first": 2624,
+      "count": 64
+    },
+    {
+      "file": "chunk_002688_002752.npz",
+      "sha256": "9787bbab8b35be080c71a4249ad808cd060bf402e5a721663dfb1a9b67b0da55",
+      "first": 2688,
+      "count": 64
+    },
+    {
+      "file": "chunk_002752_002816.npz",
+      "sha256": "2da03891613364f02ab15c9e91f71719fcb3fc1b0d908b99ca3c0eaa5d5e68be",
+      "first": 2752,
+      "count": 64
+    },
+    {
+      "file": "chunk_002816_002880.npz",
+      "sha256": "66ccb628975f205f2d58fe72f4fc956a53967945239262225e2f3f35b97030f4",
+      "first": 2816,
+      "count": 64
+    },
+    {
+      "file": "chunk_002880_002944.npz",
+      "sha256": "c42ae3e562df2717e8b22c626eed05f4167f6b30082ca23cc12e2ce9eefdb0df",
+      "first": 2880,
+      "count": 64
+    },
+    {
+      "file": "chunk_002944_003008.npz",
+      "sha256": "2aee0860ddf237a58637427e6d32cfc006cb63716648a1e6cc11ca5b4b2201ff",
+      "first": 2944,
+      "count": 64
+    },
+    {
+      "file": "chunk_003008_003072.npz",
+      "sha256": "e79862c37a108e2b19379b4cf32ea6100402c752f99bc14b51da64412a6850a3",
+      "first": 3008,
+      "count": 64
+    },
+    {
+      "file": "chunk_003072_003136.npz",
+      "sha256": "f341b9035eb19f45f4148287d0f012f2bca19b248be5f462fc30c4cbe5bd3f59",
+      "first": 3072,
+      "count": 64
+    },
+    {
+      "file": "chunk_003136_003200.npz",
+      "sha256": "30abeff0a0452927e7a49189d9463c78619a1db0febd0574a4826ea31599c73e",
+      "first": 3136,
+      "count": 64
+    },
+    {
+      "file": "chunk_003200_003264.npz",
+      "sha256": "05f0cf88aa2c0cf0ccb051d0adc0578090d05cfa212ab5c07da4785a26adad4d",
+      "first": 3200,
+      "count": 64
+    },
+    {
+      "file": "chunk_003264_003328.npz",
+      "sha256": "7dd06b2556a041191412ef937d7724ab573e4e2a7e424707068f51ae2dcc270a",
+      "first": 3264,
+      "count": 64
+    },
+    {
+      "file": "chunk_003328_003392.npz",
+      "sha256": "875649a7578ef60ee926342eb37847219d0a413420815499e1d84a2fc29afd77",
+      "first": 3328,
+      "count": 64
+    },
+    {
+      "file": "chunk_003392_003456.npz",
+      "sha256": "a251bdca496249bfae2c24bde6aec4f47f44be8daaba4553c48d867bfe706bfe",
+      "first": 3392,
+      "count": 64
+    },
+    {
+      "file": "chunk_003456_003520.npz",
+      "sha256": "e2fd2e1e00915978f0580ea1f64796b7fdd6df571cd0ae21dc82b2b0ce6d06cd",
+      "first": 3456,
+      "count": 64
+    },
+    {
+      "file": "chunk_003520_003584.npz",
+      "sha256": "d4165916995b0876093951767b44cc80fb6ed0342f990bc800042ea4332703a0",
+      "first": 3520,
+      "count": 64
+    },
+    {
+      "file": "chunk_003584_003648.npz",
+      "sha256": "4c19ffac83aa5003f56ba801de2c8f34f790d409d953d7073d49fed17c70c331",
+      "first": 3584,
+      "count": 64
+    },
+    {
+      "file": "chunk_003648_003712.npz",
+      "sha256": "a7e6e2ef04a07617141d3c8e55e79affae1922804d8913efbf1a0f7821d83507",
+      "first": 3648,
+      "count": 64
+    },
+    {
+      "file": "chunk_003712_003776.npz",
+      "sha256": "7b0056c618ef5ccb170959b3c25d90e296aeb09e90f049f05406739dd29192e9",
+      "first": 3712,
+      "count": 64
+    },
+    {
+      "file": "chunk_003776_003840.npz",
+      "sha256": "f203399ec6049d4197cb5ca7f9ca380e7ecce636863cc52e0c81091fed206b4f",
+      "first": 3776,
+      "count": 64
+    },
+    {
+      "file": "chunk_003840_003904.npz",
+      "sha256": "b399b4c34f55788d580ef8f4789c50f6c9b930602f9c169ce3f9f15ab09483b8",
+      "first": 3840,
+      "count": 64
+    },
+    {
+      "file": "chunk_003904_003968.npz",
+      "sha256": "158c96c428c35a05d074bd69cc757ad192ba65bda21578cdb43652e607307861",
+      "first": 3904,
+      "count": 64
+    },
+    {
+      "file": "chunk_003968_004032.npz",
+      "sha256": "1241d726e1bc6bde050ebd1ef84a81d78042c55a44c74eaf4295646d7155d2a3",
+      "first": 3968,
+      "count": 64
+    },
+    {
+      "file": "chunk_004032_004096.npz",
+      "sha256": "770ea07b30f88bb1bd4db6b892db6f7b855b5ea0b5bdef681f53096822ac811d",
+      "first": 4032,
+      "count": 64
+    }
+  ],
+  "mixing_established": false,
+  "physical_claim_allowed": false,
+  "checkpoint": "checkpoint_b00512_d004096.npz",
+  "checkpoint_sha256": "794e0b1a5069ae23f309743bf8b87886e0eb1dfc7d83949aa2c2d51b9bef67cc",
+  "manifest_sha256": "a41e100732403af888eb9aeb4957c60b4ada7aac2b9092ee4d51de57cc153b29",
+  "cpu_seconds": 1706.948974639,
+  "final_step_sizes": [
+    0.41919003382261505,
+    0.41919003382261505
+  ]
+}

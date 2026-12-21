@@ -1,0 +1,5 @@
+$\Delta_\sigma$ & $0.5111(48)$ & $0.518149$ & $-1.37$
+$\Delta_\epsilon$ & $1.4031(85)$ & $1.412625$ & $-0.68$
+$\lambda_{\sigma\sigma\epsilon}$ & $1.0492(38)$ & $1.051854$ & $-0.25$
+$\lambda_{\sigma\epsilon\sigma}$ & $1.0380(70)$ & $1.051854$ & $-1.32$
+$\lambda_{\epsilon\epsilon\epsilon}$ & $1.502(17)$ & $1.532443$ & $-2.00$
